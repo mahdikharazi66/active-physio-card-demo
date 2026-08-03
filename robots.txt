@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahdikharazi66.github.io/active-physio-card-demo/sitemap.xml
