@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f3eee7" />
+    <meta
+      name="description"
+      content="نمونهٔ مستقل انیمیشن سه‌بعدی کارت‌های خدمات فیزیوتراپی"
+    />
+    <title>نمونه انیمیشن کارت‌ها | Active Physiotherapy</title>
+    <link rel="preload" href="./estedad-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./knee-assessment.avif" as="image" type="image/avif" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+
+  <body>
+    <main class="page">
+      <span class="demo-badge" aria-label="نسخه نمایشی مستقل">CARD LAB</span>
+
+      <header class="intro">
+        <p>آزمایش مستقل / کارت‌های سه‌بعدی</p>
+        <h1>
+          فقط حرکت کارت‌ها؛
+          <span>بدون دخالت صفحهٔ اصلی.</span>
+        </h1>
+        <div class="intro-copy">
+          <p>
+            با اسکرول به پایین، هر کارت به‌نرمی بالا می‌رود، با پرسپکتیو سه‌بعدی
+            لولا می‌شود و کارت بعدی را نمایان می‌کند.
+          </p>
+          <span aria-hidden="true">↓</span>
+        </div>
+      </header>
+
+      <section
+        class="scene"
+        data-card-scene
+        style="--card-count: 3"
+        aria-label="آزمایش اسکرول کارت‌های خدمات"
+      >
+        <div class="sticky">
+          <div class="scene-header" aria-hidden="true">
+            <span>CARD MOTION LAB</span>
+            <span data-card-status>۰۱</span>
+          </div>
+
+          <div class="deck" data-card-deck>
+            <article class="card card-1" data-card data-active="true" style="z-index: 3">
+              <div class="plane" data-card-plane>
+                <div class="media">
+                  <img
+                    src="./knee-assessment.avif"
+                    alt=""
+                    width="900"
+                    height="1060"
+                    style="object-position: 50% 52%"
+                    fetchpriority="high"
+                  />
+                  <span>۰۱</span>
+                </div>
+                <div class="copy">
+                  <p>ارزیابی و درمان</p>
+                  <h2>فیزیوتراپی ستون فقرات</h2>
+                  <div class="rule" aria-hidden="true"></div>
+                  <p>
+                    یک مسیر درمانی دقیق برای کمردرد، گردن‌درد و محدودیت‌های حرکتی؛
+                    با تمرکز بر علت اصلی مشکل.
+                  </p>
+                  <span class="number" aria-hidden="true">۰۱</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-2" data-card data-active="false" style="z-index: 2">
+              <div class="plane" data-card-plane>
+                <div class="media">
+                  <img
+                    src="./movement-training.avif"
+                    alt=""
+                    width="900"
+                    height="1060"
+                    style="object-position: 50% 46%"
+                    loading="lazy"
+                  />
+                  <span>۰۲</span>
+                </div>
+                <div class="copy">
+                  <p>قدرت و بازگشت</p>
+                  <h2>بازتوانی ورزشی</h2>
+                  <div class="rule" aria-hidden="true"></div>
+                  <p>
+                    بازگشت مرحله‌به‌مرحله و مطمئن به تمرین، ورزش و فعالیت روزمره با
+                    برنامه‌ای متناسب با بدن شما.
+                  </p>
+                  <span class="number" aria-hidden="true">۰۲</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-3" data-card data-active="false" style="z-index: 1">
+              <div class="plane" data-card-plane>
+                <div class="media">
+                  <img
+                    src="./manual-therapy.avif"
+                    alt=""
+                    width="900"
+                    height="1060"
+                    style="object-position: 50% 50%"
+                    loading="lazy"
+                  />
+                  <span>۰۳</span>
+                </div>
+                <div class="copy">
+                  <p>حرکت و رهایی</p>
+                  <h2>درمان دستی و تمرین‌درمانی</h2>
+                  <div class="rule" aria-hidden="true"></div>
+                  <p>
+                    ترکیبی از تکنیک‌های دستی و تمرین‌های کاربردی برای کاهش درد و
+                    بهترشدن کیفیت حرکت.
+                  </p>
+                  <span class="number" aria-hidden="true">۰۳</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="progress" aria-hidden="true">
+            <i><span data-card-progress></span></i>
+            <small>SCROLL</small>
+          </div>
+        </div>
+      </section>
+
+      <footer class="outro">
+        <p>پایان آزمایش</p>
+        <h2>موتور کارت‌ها آماده است تا وارد نسخهٔ اصلی سایت شود.</h2>
+        <a href="#top" data-back-to-top>مشاهده دوباره</a>
+      </footer>
+    </main>
+
+    <noscript>
+      <p class="noscript">برای اجرای انیمیشن کارت‌ها، جاوااسکریپت مرورگر را فعال کنید.</p>
+    </noscript>
+  </body>
+</html>
